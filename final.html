@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy 18th, Shiko ❤️ | Forever Us</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="final">
+  <!-- Full-screen gold & pink confetti canvas -->
+  <canvas class="confetti-canvas" id="confettiCanvas" aria-hidden="true"></canvas>
+
+  <!-- Decorative floating white/pink hearts & gold stars -->
+  <div class="floating-decor" id="floatingDecor" aria-hidden="true"></div>
+
+  <!-- Smooth page transition overlay -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top progress indicator -->
+    <header class="top-bar">
+      <a href="message.html" class="brand-tag brand-link" data-nav="message.html">Tracy &amp; Shiko</a>
+      <div class="progress-pill" aria-label="Journey progress: step 5 of 5">
+        <span class="progress-text">05 / 05</span>
+        <span class="progress-dots" aria-hidden="true">
+          <span class="dot is-complete"></span>
+          <span class="dot is-complete"></span>
+          <span class="dot is-complete"></span>
+          <span class="dot is-complete"></span>
+          <span class="dot is-active"></span>
+        </span>
+      </div>
+    </header>
+
+    <main class="final-main">
+      <!-- Main Final Celebration Card -->
+      <section class="final-card" id="finalCard" aria-labelledby="final-heading">
+        <div class="final-sparkles" aria-hidden="true">
+          <span>✦</span>
+          <span class="sparkle-heart">♥</span>
+          <span>✦</span>
+        </div>
+
+        <p class="eyebrow">HERE'S TO 18 &amp; FOREVER</p>
+
+        <h1 id="final-heading" class="final-quote">
+          "And if we ever become old women who forget half the things we did, I
+          hope we never forget how much fun we had growing up together. Here's
+          to many more years of us. Happy 18th, Shiko. ❤️"
+        </h1>
+
+        <div class="final-hearts-row" aria-hidden="true">
+          <span class="heart-white">♡</span>
+          <span class="heart-pink">♥</span>
+          <span class="heart-gold">✦</span>
+          <span class="heart-pink">♥</span>
+          <span class="heart-white">♡</span>
+        </div>
+
+        <div class="cta-wrap">
+          <button type="button" class="btn-primary" id="closeGiftBtn">
+            Close this little gift ✨
+          </button>
+        </div>
+      </section>
+
+      <!-- Closing Keepsake Card (Revealed after clicking "Close this little gift ✨") -->
+      <section class="final-card closing-card" id="closingCard" hidden aria-live="polite">
+        <div class="closing-seal" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path
+              d="M16 27.2C16 27.2 5 20.4 5 11.9C5 8.3 7.8 5.5 11.2 5.5C13.3 5.5 15.1 6.6 16 8.3C16.9 6.6 18.7 5.5 20.8 5.5C24.2 5.5 27 8.3 27 11.9C27 20.4 16 27.2 16 27.2Z"
+              fill="currentColor"
+            />
+          </svg>
+        </div>
+
+        <p class="closing-eyebrow">GIFT WRAPPED WITH LOVE</p>
+        <h2 class="closing-message">Made with love, from Tracy to Shiko ❤️</h2>
+        <p class="closing-subtext">
+          Have the sweetest, happiest 18th birthday. You deserve every good
+          thing coming your way ✨
+        </p>
+
+        <a href="index.html" class="btn-secondary replay-link" data-nav="index.html">
+          Open this gift again ↺
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Happy 18th Birthday, Shiko ❤️ ✨</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

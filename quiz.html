@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Quiz About Us 😂 | Happy 18th, Shiko</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="quiz">
+  <!-- Decorative floating hearts & gold stars -->
+  <div class="floating-decor" id="floatingDecor" aria-hidden="true"></div>
+
+  <!-- Smooth page transition overlay -->
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <div class="page-shell">
+    <!-- Top progress indicator -->
+    <header class="top-bar">
+      <a href="wishes.html" class="brand-tag brand-link" data-nav="wishes.html">Tracy &amp; Shiko</a>
+      <div class="progress-pill" aria-label="Journey progress: step 3 of 5">
+        <span class="progress-text">03 / 05</span>
+        <span class="progress-dots" aria-hidden="true">
+          <span class="dot is-complete"></span>
+          <span class="dot is-complete"></span>
+          <span class="dot is-active"></span>
+          <span class="dot"></span>
+          <span class="dot"></span>
+        </span>
+      </div>
+    </header>
+
+    <main class="quiz-main">
+      <!-- Page Heading -->
+      <section class="page-intro quiz-intro" aria-labelledby="quiz-heading">
+        <p class="eyebrow">MEMORY CHECK</p>
+        <h1 id="quiz-heading" class="page-title">A Little Quiz About Us 😂</h1>
+        <p class="page-subtitle">
+          Let's see how sharp your memory really is before you officially start
+          acting like a serious adult.
+        </p>
+      </section>
+
+      <!-- Active Quiz Card -->
+      <section class="quiz-card" id="quizCard" aria-live="polite">
+        <div class="quiz-meta">
+          <span class="quiz-step" id="quizStepText">Question 1 of 7</span>
+          <span class="quiz-score-badge" id="quizScoreBadge">Score: 0</span>
+        </div>
+
+        <!-- Quiz Progress Bar -->
+        <div class="quiz-progress-track" aria-hidden="true">
+          <div class="quiz-progress-fill" id="quizProgressFill"></div>
+        </div>
+
+        <form id="quizForm" novalidate>
+          <fieldset class="quiz-fieldset">
+            <legend class="quiz-question" id="quizQuestion"></legend>
+            <div class="quiz-options" id="quizOptions"></div>
+          </fieldset>
+
+          <!-- Immediate Personalized Feedback -->
+          <div class="quiz-feedback" id="quizFeedback" hidden>
+            <p class="feedback-status" id="feedbackStatus"></p>
+            <p class="feedback-message" id="feedbackMessage"></p>
+            <p class="feedback-answer" id="feedbackAnswer"></p>
+          </div>
+
+          <!-- Submit / Next Question Controls -->
+          <div class="quiz-actions">
+            <button type="submit" class="btn-primary" id="submitAnswerBtn" disabled>
+              Lock In My Answer ✨
+            </button>
+            <button type="button" class="btn-primary" id="nextQuestionBtn" hidden>
+              Next Question →
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Final Results Card (Hidden until Question 7 is completed) -->
+      <section class="quiz-card quiz-results" id="quizResults" hidden aria-live="polite">
+        <p class="eyebrow">QUIZ COMPLETE 🎉</p>
+        <div class="results-score-ring">
+          <span class="results-score-number" id="finalScoreNumber">0</span>
+          <span class="results-score-total">/ 7</span>
+        </div>
+        <h2 class="results-title" id="resultsTitle"></h2>
+        <p class="results-comment" id="resultsComment"></p>
+
+        <div class="results-actions">
+          <a href="message.html" class="btn-primary" data-nav="message.html">
+            Read What I Really Want to Tell You 💗
+          </a>
+          <button type="button" class="btn-secondary" id="retakeQuizBtn">
+            Play Again ↺
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Made with love from Tracy to Shiko ✨</p>
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
